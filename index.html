@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gupta General Store - Cash Counter & Billing</title>
+  <link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header>
+<div class="brand">
+  <div class="logo" aria-label="Gupta store logo">GG</div>
+  <div class="brand-copy">
+    <h1>Gupta General Store &amp; Gift Corner</h1>
+    <span class="brand-tag">Your Everyday Shopping Partner</span>
+  </div>
+</div>
+<p>Cash Counter <span aria-hidden="true">✦</span> Fast Billing <span aria-hidden="true">✦</span> Easy Cash Counting</p>
+</header>
+<main class="wrap">
+<section class="card no-print">
+<h2><span class="step-icon">₹</span> 1. Cash Note Counter</h2><p class="note">Har denomination ke note/coin ki quantity likhein. Total cash automatically calculate hoga.</p>
+<div class="cashstats"><div class="stat"><span>Total cash counted</span><strong id="cashTotal">₹0</strong></div><div class="stat"><span>Total notes / coins</span><strong id="pieces">0</strong></div><div class="stat"><span>Bill amount</span><strong id="billDue">₹0</strong></div></div>
+<div class="tablewrap"><table><thead><tr><th>Cash note / coin</th><th class="right">Quantity</th><th class="right">Total amount</th></tr></thead><tbody id="denoms"></tbody><tfoot><tr><th>Total</th><th class="right" id="piecesFoot">0</th><th class="right" id="cashFoot">₹0</th></tr></tfoot></table></div>
+<div class="actions"><button id="resetCash">Reset cash count</button><button class="primary" id="useCash">Use counted cash as amount received</button></div><p id="cashMessage" class="message"></p>
+</section>
+<section class="card no-print">
+<h2><span class="step-icon">🧾</span> 2. Billing</h2><form id="itemForm"><div class="grid"><div class="field"><label for="itemName">Item name</label><input id="itemName" placeholder="e.g. Pen, Notebook" required></div><div class="field"><label for="price">Price per item (₹)</label><input id="price" type="number" min="0.01" step="0.01" placeholder="0" required></div><div class="field"><label for="qty">Quantity</label><input id="qty" type="number" min="1" step="1" value="1" required></div></div><div class="actions"><button class="primary" type="submit">+ Add to bill</button><button type="button" id="clearBill" class="danger">Clear bill</button></div></form>
+<div class="tablewrap" style="margin-top:16px"><table><thead><tr><th>Item</th><th class="right">Price</th><th class="right">Qty</th><th class="right">Amount</th><th class="right">Remove</th></tr></thead><tbody id="items"><tr><td colspan="5">No items added.</td></tr></tbody></table></div>
+<div class="totals"><div class="row"><span>Subtotal</span><strong id="subtotal">₹0</strong></div><div class="row"><label for="discount" style="align-self:center">Discount (₹)</label><input id="discount" type="number" min="0" step="0.01" value="0" style="max-width:130px;text-align:right"></div><div class="row grand"><span>Grand total</span><strong id="grandTotal">₹0</strong></div></div>
+</section>
+<section class="card no-print"><h2><span class="step-icon">✓</span> 3. Payment</h2><div class="grid"><div class="field"><label for="received">Amount received (₹)</label><input id="received" type="number" min="0" step="0.01" placeholder="Enter received amount"></div><div class="field"><label>Balance due</label><input id="balance" readonly value="₹0"></div><div class="field"><label>Change to return</label><input id="change" readonly value="₹0"></div></div><div class="actions"><button class="primary" id="printBill">Create / Print Bill</button><button id="newBill">New Bill</button></div><p id="message" class="message"></p></section>
+<section id="receipt" class="receipt"><h2>GUPTA GENERAL STORE &amp; GIFT CORNER</h2><p>SALES BILL</p><p id="receiptDate" class="small"></p><hr><div id="receiptItems"></div><hr><div class="row"><span>Subtotal</span><strong id="rSub"></strong></div><div class="row"><span>Discount</span><strong id="rDiscount"></strong></div><div class="row"><span>GRAND TOTAL</span><strong id="rTotal"></strong></div><div class="row"><span>Received</span><strong id="rReceived"></strong></div><div class="row"><span>Change</span><strong id="rChange"></strong></div><hr><p>Thank you! Please visit again.</p></section>
+</main>
+  <script src="js/script.js"></script></body></html>

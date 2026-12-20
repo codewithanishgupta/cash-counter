@@ -1,0 +1,51 @@
+:root{--navy:#102a43;--blue:#1769aa;--ink:#172b4d;--muted:#62748a;--surface:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(135deg,#edf5ff 0%,#f7f9fc 45%,#fff8e9 100%);color:var(--ink);font:15px/1.5 "Segoe UI",Arial,sans-serif}
+header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:30px 18px 28px;background:linear-gradient(120deg,#102a43 0%,#174f7b 55%,#1769aa 100%);box-shadow:0 8px 24px #102a4326}
+header:before,header:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;pointer-events:none}
+header:before{width:240px;height:240px;top:-150px;left:7%}header:after{width:310px;height:310px;right:-100px;bottom:-235px}
+.brand{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:15px;max-width:1000px;margin:0 auto 8px}
+.logo{width:66px;height:66px;flex:0 0 66px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(145deg,#ffd66b,#f5a623);color:#17365d;font-size:25px;font-weight:900;letter-spacing:-2px;border:3px solid #ffffff70;box-shadow:0 6px 18px #0002}
+.brand-copy{text-align:left}header h1{margin:0;font-size:clamp(22px,3vw,34px);line-height:1.15;letter-spacing:.2px;font-weight:850}
+.brand-tag{display:inline-block;margin-top:8px;padding:4px 10px;border-radius:99px;background:#ffffff17;border:1px solid #ffffff36;color:#ffe5a3;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+header p{margin:8px 0 0;color:#e0efff;font-size:15px}
+.wrap{max-width:1080px;margin:26px auto;padding:0 16px}
+.card{position:relative;background:var(--surface);border:1px solid #dce6f1;border-radius:18px;padding:22px;margin-bottom:20px;box-shadow:0 8px 26px #193b5b0c;transition:box-shadow .2s,border-color .2s}
+.card:hover{box-shadow:0 12px 30px #193b5b14;border-color:#c7d9ec}
+h2{display:flex;align-items:center;gap:11px;font-size:21px;line-height:1.25;margin:0 0 12px;color:#163b60;font-weight:800}
+.step-icon{display:inline-grid;place-items:center;width:39px;height:39px;flex:0 0 39px;border-radius:12px;background:linear-gradient(145deg,#e5f2ff,#d2e8ff);color:#1769aa;font-size:20px}
+.note{color:var(--muted);font-size:14px;margin:0 0 17px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.field label{display:block;font-size:13px;font-weight:750;margin-bottom:7px;color:#465e77}
+input{width:100%;padding:12px 13px;border:1px solid #cbd9e8;border-radius:10px;font:inherit;color:var(--ink);background:#fbfdff;transition:border-color .15s,box-shadow .15s}
+input:focus{outline:none;border-color:#2585d8;box-shadow:0 0 0 3px #2585d81c;background:#fff}
+input[readonly]{background:#f0f6fc;color:#164d78;font-weight:750}
+button{border:1px solid transparent;border-radius:10px;padding:11px 16px;font:inherit;font-weight:750;cursor:pointer;background:#eaf1f8;color:#254966;transition:transform .15s,filter .15s,box-shadow .15s}
+button:hover{filter:brightness(.98);transform:translateY(-1px)}button:active{transform:translateY(0)}
+button.primary{background:linear-gradient(120deg,#1769aa,#2585d8);color:#fff;box-shadow:0 4px 10px #1769aa22}
+button.danger{background:#fff0f0;color:#b4232d;border-color:#ffd7d7}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.tablewrap{overflow-x:auto;border:1px solid #e5edf5;border-radius:12px}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{padding:12px 11px;border-bottom:1px solid #e8eef5;text-align:left}
+th{font-size:11px;color:#526a82;text-transform:uppercase;letter-spacing:.7px;background:#f3f7fc;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#f9fcff}td.right,th.right{text-align:right}
+td input{max-width:120px;margin-left:auto;text-align:right;padding:8px}
+.badge{font-weight:850;color:#174e7a;background:linear-gradient(135deg,#eaf5ff,#dceeff);border:1px solid #cde4fa;padding:7px 11px;border-radius:9px;display:inline-block;min-width:108px;text-align:center}
+.totals{background:linear-gradient(135deg,#f4f9ff,#f8fbff);border:1px solid #e1edf8;padding:15px 17px;border-radius:13px;margin-top:16px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px 0}.row strong{font-size:17px;color:#1c4264}
+.grand{border-top:1px dashed #c8d9e9;margin-top:7px;padding-top:14px;font-size:20px;font-weight:bold}
+.grand span,.grand strong{color:#087653;font-size:22px}
+.receipt{display:none;font-family:monospace;max-width:360px;margin:20px auto;padding:12px;color:#000;background:#fff}
+.receipt h2{text-align:center}.receipt p{text-align:center;margin:4px}.small{font-size:12px}.remove{padding:5px 10px;min-width:34px}
+.message{font-size:13px;color:#1769aa;margin-top:10px;min-height:16px;font-weight:650}
+.cashstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+.stat{position:relative;overflow:hidden;background:linear-gradient(135deg,#f1f8ff,#e7f2ff);border:1px solid #d7e9fa;border-radius:14px;padding:15px}
+.stat:nth-child(2){background:linear-gradient(135deg,#f2fbf7,#e3f7ed);border-color:#d1eddf}
+.stat:nth-child(3){background:linear-gradient(135deg,#fff9e9,#fff0c9);border-color:#f6e5b6}
+.stat span{font-size:12px;color:#536a80;font-weight:750;text-transform:uppercase;letter-spacing:.4px}
+.stat strong{display:block;font-size:clamp(20px,2.3vw,27px);line-height:1.2;margin-top:7px;color:#174e7a;font-variant-numeric:tabular-nums}
+.stat:nth-child(2) strong{color:#137653}.stat:nth-child(3) strong{color:#946200}
+tfoot th{background:#eaf3fc;color:#173e62;font-size:13px}
+@media(max-width:700px){.grid{grid-template-columns:1fr 1fr}.cashstats{grid-template-columns:1fr}.wrap{margin:14px auto;padding:0 10px}.card{padding:15px;border-radius:14px}header{padding:23px 12px}.logo{width:54px;height:54px;flex-basis:54px;border-radius:16px;font-size:21px}.brand{gap:10px}header h1{font-size:21px}h2{font-size:19px}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.brand{align-items:flex-start}.logo{width:47px;height:47px;flex-basis:47px;font-size:18px;border-radius:13px}.brand-tag{font-size:9px;letter-spacing:1.3px}.card{padding:13px}th,td{padding:9px 7px;font-size:13px}.badge{min-width:85px;padding:6px 7px}}
+@media print{body{background:#fff}.no-print,header,.card{display:none!important}.receipt{display:block!important;margin:0 auto;width:72mm;max-width:72mm;padding:0}.receipt table{font-size:11px}@page{size:80mm auto;margin:4mm}}
